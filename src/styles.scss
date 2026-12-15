@@ -1,6 +1,14 @@
 @import "primeicons/primeicons.css";
 @import "primeflex/primeflex.css";
 
+.icone-pets {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    background-color: currentColor;
+    mask: url("assets/icons/pets.svg") center / contain no-repeat;
+    vertical-align: -0.125em;
+}
 
 html,
 body {
