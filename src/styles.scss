@@ -1,13 +1,62 @@
 @import "primeicons/primeicons.css";
 @import "primeflex/primeflex.css";
 
-.icone-pets {
+.icone-pets,
+.icone-vestuario,
+.icone-calcados,
+.icone-self-care {
     display: inline-block;
     width: 1em;
     height: 1em;
     background-color: currentColor;
-    mask: url("assets/icons/pets.svg") center / contain no-repeat;
     vertical-align: -0.125em;
+}
+
+.icone-pets {
+    mask: url("assets/icons/pets.svg") center / contain no-repeat;
+}
+
+.icone-vestuario {
+    mask: url("assets/icons/vestuario.svg") center / contain no-repeat;
+}
+
+.icone-calcados {
+    mask: url("assets/icons/calcados.svg") center / contain no-repeat;
+}
+
+.icone-self-care {
+    mask: url("assets/icons/self-care.svg") center / contain no-repeat;
+}
+
+.icone-categoria.pi-star,
+.icone-categoria.pi-bullseye,
+.icon-item .pi-star,
+.icon-item .pi-bullseye {
+    display: inline-block;
+    width: 1rem;
+    height: 1rem;
+    background-color: currentColor;
+    vertical-align: -0.125em;
+}
+
+.icone-categoria.pi-star::before,
+.icon-item .pi-star::before,
+.icone-categoria.pi-bullseye::before,
+.icon-item .pi-bullseye::before {
+    content: none;
+}
+
+.icone-categoria.pi-star,
+.icon-item .pi-star {
+    width: 1.15em;
+    height: 1.15em;
+    mask: url("assets/icons/bebida.svg") center / contain no-repeat;
+}
+
+.icone-categoria.pi-bullseye,
+.icon-item .pi-bullseye {
+    
+    mask: url("assets/icons/cac.svg") center / contain no-repeat;
 }
 
 html,
